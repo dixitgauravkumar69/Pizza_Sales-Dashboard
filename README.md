@@ -6,7 +6,7 @@ This is a **Power BI dashboard** visualizing pizza sales data. It provides insig
 
 ## 🔹 Dashboard Preview
 
-![Pizza Sales Dashboard](8b1ee2d0-671d-4f0a-84ad-7299b8f7a8a3.png)
+![Pizza Sales Dashboard](Screenshot 2025-09-20 12644.png)
 
 ---
 
